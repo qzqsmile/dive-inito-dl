@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+.worktrees/
+.claude/
+.vscode/
+data/FashionMNIST/
+d2l-en.pdf
+ch5/submission.csv
+ch6/x-file
+ch6/x-files
+ch6/mydict
+ch6/mlp.params
